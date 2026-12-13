@@ -18,11 +18,11 @@
 <header class="site-header">
   <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
   <nav class="nav nav-left">
-    {% for n in nav %}<a href="{{ n.href }}" data-section="{{ n.key }}"{% if n.key == active %} class="active"{% endif %}>{{ n.label }}</a>{% endfor %}
+    {% for n in nav %}<a href="{{ n.href }}"{% if n.section %} data-section="{{ n.section }}"{% endif %}{% if n.key == active %} class="active"{% endif %}>{{ n.label }}</a>{% endfor %}
   </nav>
   <a class="logo" href="{{ base }}/"><img src="{{ logo.thumb }}" width="{{ logo.w }}" height="{{ logo.h }}" alt="{{ site.title }} — How the Ball Taught the World to Play"></a>
   <nav class="nav nav-right">
-    {% for n in nav_right %}<a href="{{ n.href }}"{% if n.key == active %} class="active" aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}
+    {% for n in nav_right %}<a href="{{ n.href }}"{% if n.section %} data-section="{{ n.section }}"{% endif %}{% if n.key == active %} class="active" aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}
   </nav>
 </header>
 <main>{% block main %}{% endblock %}</main>

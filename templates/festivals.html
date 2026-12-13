@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% from "_laurel.html" import laurel %}
+{% block path %}/festivals/{% endblock %}
+{% macro row(f, show_laurel) %}
+<li{% if show_laurel %} class="with-laurel"{% endif %}>
+  {% if show_laurel %}<span class="laurel">{% if f.laurel_img %}<img src="{{ f.laurel_img.thumb }}" width="{{ f.laurel_img.w }}" height="{{ f.laurel_img.h }}" alt="{{ f.name }} laurel" loading="lazy">{% elif f.laurel_text %}{{ laurel(f.laurel_text.top, f.laurel_text.name, f.year) }}{% endif %}</span>{% endif %}
+  <span class="fest-text">
+    <span class="fest-name">{{ f.name }}</span>
+    {% if f.note %}<span class="fest-note">{{ f.note }}</span>{% endif %}
+  </span>
+  <span class="fest-meta">{{ [f.place, (f.when ~ ", " ~ f.year) if (f.when and not show_laurel) else (f.when or (f.year if not show_laurel else ""))] | select | join(" · ") }}</span>
+</li>
+{% endmacro %}
+{% block main %}
+<div class="page-body festivals">
+  <h1>Festivals</h1>
+  {% if intro %}<div class="intro">{{ intro | md | safe }}</div>{% endif %}
+  <div class="tally">
+    <div><b>{{ tally.festivals }}</b><span>festivals</span></div>
+    <div><b>{{ tally.countries }}</b><span>countries</span></div>
+    <div><b>{{ tally.screenings }}+</b><span>screenings</span></div>
+  </div>
+  {% if awards %}
+  <div class="awards">
+    <h2>Awards</h2>
+    <ul>{% for a in awards %}<li><span class="award">{{ a.award }}</span><span class="award-fest">{{ a.festival }}, {{ a.year }}</span></li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+  {% for y in years %}
+  <section class="fest-year">
+    <h2>{{ y.year or "Also screened at" }}</h2>
+    <ul>{% for f in y.festivals %}{{ row(f, true) }}{% endfor %}</ul>
+  </section>
+  {% endfor %}
+  {% if special %}
+  <section class="fest-year special">
+    <h2>Special screenings</h2>
+    <ul>{% for f in special %}{{ row(f, false) }}{% endfor %}</ul>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

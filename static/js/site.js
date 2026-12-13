@@ -15,7 +15,7 @@
   // Homepage: highlight the menu item of the section on screen
   const sections = [...document.querySelectorAll(".home .index-section")];
   if (sections.length && "IntersectionObserver" in window) {
-    const links = [...document.querySelectorAll(".nav-left a")];
+    const links = [...document.querySelectorAll(".nav a[data-section]")];
     const io = new IntersectionObserver((entries) => {
       entries.forEach((en) => {
         if (en.isIntersecting) links.forEach((l) => l.classList.toggle("active", l.dataset.section === en.target.id));

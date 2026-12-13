@@ -8,7 +8,7 @@ sections:
     “A SXSW must-see film… Far-reaching and meaningful.  This film is a whole new ballgame” - *Charles Trapunski, Scene Creek*
 
     “This globetrotting chronicle goes beyond the expected… Amazing cinematography” - *Norm Schrager, Meet in the Lobby*
-- id: intro-horizon
+- id: about
   nav: About
   background: home-page-3-06-16-v13.jpg
   text: |-
@@ -45,8 +45,8 @@ sections:
   - sxsw-06.jpg
   - sxsw-07.jpg
   - sxsw-08.jpg
-- id: watch
-  nav: Watch
+- id: streaming
+  nav: Streaming
   text: |-
     **Watch BOUNCE on:**
 

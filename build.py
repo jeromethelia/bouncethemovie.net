@@ -21,6 +21,8 @@ BASE = os.environ.get("BASE_PATH", "").rstrip("/")
 THUMB_W = 1200   # grid / inline images
 FULL_W = 2400    # lightbox / full-screen backgrounds
 CACHE = os.path.join(ROOT, ".imgcache")
+# Countries named at the end of a festival's `place`; anything else (a US state) counts as the USA.
+COUNTRIES = {"Germany", "Norway", "UK", "Indonesia", "Spain", "Brazil", "Canada", "Israel", "Scotland", "France", "Italy"}
 
 env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "templates")),
                   autoescape=select_autoescape(["html"]))
@@ -107,8 +109,10 @@ def main():
 
     home = load("home.yml")
     sections = home["sections"]
-    nav = [{"href": f"{BASE}/#{s['id']}", "label": s["nav"], "key": s["id"]} for s in sections]
-    nav_right = [{"href": f"{BASE}/{p['path']}/", "label": p["nav"], "key": p["path"]} for p in SITE["pages"]]
+    menu = [{"href": f"{BASE}/#{n['section']}" if n.get("section") else f"{BASE}/{n['page']}/",
+             "label": n["label"], "key": n.get("section") or n["page"], "section": n.get("section")}
+            for n in SITE["nav"]]
+    nav, nav_right = menu[:SITE["nav_left"]], menu[SITE["nav_left"]:]
     logo = image("site", SITE["logo"])
     socials = SITE.get("social", [])
     g = {"site": SITE, "nav": nav, "nav_right": nav_right, "base": BASE, "logo": logo, "socials": socials}
@@ -122,17 +126,23 @@ def main():
         s["slides"] = [image("news", n) for n in s.get("slideshow", [])]
     write("/", env.get_template("home.html").render(**g, active="home", title=None, sections=sections))
 
-    # ---- screenings: the festival run, grouped by year ----
+    # ---- festivals: the festival run grouped by year, special screenings, tally, awards ----
     fest = load("festivals.yml")
     years = []
     for f in fest["festivals"]:
+        f["laurel_img"] = image("laurels", f.get("laurel"))
         y = str(f.get("year") or "")
         if not years or years[-1]["year"] != y:
             years.append({"year": y, "festivals": []})
         years[-1]["festivals"].append(f)
-    write("/screenings/", env.get_template("screenings.html").render(
-        **g, active="screenings", title="Screenings", intro=fest.get("intro"), years=years,
-        special=fest.get("special") or []))
+    special = fest.get("special") or []
+    us = lambda place: not place or place.split(",")[-1].strip() not in COUNTRIES
+    countries = {("USA" if us(f.get("place")) else f["place"].split(",")[-1].strip()) for f in fest["festivals"]}
+    tally = {"festivals": len(fest["festivals"]), "countries": len(countries),
+             "screenings": sum(int(f.get("screenings") or 1) for f in fest["festivals"] + special)}
+    write("/festivals/", env.get_template("festivals.html").render(
+        **g, active="festivals", title="Festivals", intro=fest.get("intro"), years=years,
+        special=special, awards=fest.get("awards") or [], tally=tally))
 
     # ---- gallery ----
     imgs = [image("gallery", n) for n in load("gallery.yml")["images"]]

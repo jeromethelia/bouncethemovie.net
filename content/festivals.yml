@@ -1,161 +1,230 @@
-# Festival run of BOUNCE, shown on /screenings/ in this order (grouped by year).
-# laurel: true = one of the 18 laurels on the homepage image.
-# Fields: name, place, when, note (optional, Markdown), laurel (optional)
-intro: |-
-  BOUNCE premiered at SXSW in March 2015 and went on to screen at festivals around the world.
+# The /screenings/ page.
+# festivals: grouped by year in the order listed. Each one:
+#   name, place, when (optional), note (optional), year
+#   laurel: image in content/images/laurels/  -- or --  laurel_text: {top, name} to draw a simple laurel
+#   screenings: how many times it screened there (for the tally at the top; 1 if unsure)
+# special: non-festival screenings, listed after the festivals.
+# awards: shown at the top of the page.
+intro: BOUNCE premiered at SXSW in March 2015 and went on to screen at festivals around the world.
+awards:
+- award: Best Documentary
+  festival: Northeast Film Festival
+  year: 2015
+- award: Special Jury Award
+  festival: Rio International Sportmovies Festival (FIFE)
+  year: 2015
+- award: Best Film (Àmfora Ciutat de Barcelona)
+  festival: BCN Sports Film Festival
+  year: 2016
 festivals:
-  - year: 2015
-    name: SXSW Film Festival
-    place: Austin, Texas
-    when: March 14–21
-    note: World Premiere
-    laurel: true
-  - year: 2015
-    name: Independent Film Festival Boston
-    place: Somerville, Massachusetts
-    when: April 26
-    laurel: true
-  - year: 2015
-    name: Telluride Mountainfilm
-    place: Telluride, Colorado
-    when: May 22–24
-    laurel: true
-  - year: 2015
+- year: 2015
+  name: SXSW Film Festival
+  place: Austin, Texas
+  when: March 14–21
+  note: World Premiere
+  laurel: sxsw.png
+  screenings: 4
+- year: 2015
+  name: Independent Film Festival Boston
+  place: Somerville, Massachusetts
+  when: April 26
+  laurel: iffboston.png
+  screenings: 1
+- year: 2015
+  name: Telluride Mountainfilm
+  place: Telluride, Colorado
+  when: May 22–24
+  laurel: mountainfilm.png
+  screenings: 2
+- year: 2015
+  name: Destiny City Film Festival
+  place: Tacoma, Washington
+  when: August 28
+  laurel_text:
+    top: Official Selection
     name: Destiny City Film Festival
-    place: Tacoma, Washington
-    when: August 28
-  - year: 2015
-    name: Portland Film Festival
-    place: Portland, Oregon
-    when: September 4
-    laurel: true
-  - year: 2015
-    name: DocUtah
-    place: St. George, Utah
-    when: September 10–11
-    laurel: true
-  - year: 2015
-    name: Northeast Film Festival
-    place: ""
-    when: September 11
-    note: Winner, Best Documentary
-    laurel: true
-  - year: 2015
-    name: Berlin International Film Festival Awards (IFAB)
-    place: Berlin, Germany
-    when: September 22
-    laurel: true
-  - year: 2015
-    name: Bergen International Film Festival (BIFF)
-    place: Bergen, Norway
-    when: September 23–29
-    laurel: true
-  - year: 2015
-    name: Raindance Film Festival
-    place: London, UK
-    when: September 24–25
-    laurel: true
-  - year: 2015
-    name: Balinale International Film Festival
-    place: Bali, Indonesia
-    when: September 25
-    laurel: true
-  - year: 2015
-    name: Hell's Half Mile Film & Music Festival
-    place: Bay City, Michigan
-    when: September 25–27
-    laurel: true
-  - year: 2015
-    name: Portsmouth International Film Festival
-    place: Portsmouth, UK
-    when: September 27
-  - year: 2015
-    name: Marbella International Film Festival
-    place: Marbella, Spain
-    when: October 7–11
-  - year: 2015
-    name: Tallgrass International Film Festival
-    place: Wichita, Kansas
-    when: October
-    laurel: true
-  - year: 2015
-    name: Flyway Film Festival
-    place: Pepin, Wisconsin
-    when: ""
-    laurel: true
-  - year: 2015
-    name: Savannah Film Festival
-    place: Savannah, Georgia
-    when: October–November
-    laurel: true
-  - year: 2015
-    name: St. Louis International Film Festival
-    place: St. Louis, Missouri
-    when: November
-    laurel: true
-  - year: 2015
-    name: Napa Valley Film Festival
-    place: Napa Valley, California
-    when: November
-    laurel: true
-  - year: 2015
-    name: DOC NYC
-    place: New York, New York
-    when: November 12–19
-    note: New York Premiere, Jock Docs section
-    laurel: true
-  - year: 2015
-    name: Loft Film Fest
-    place: Tucson, Arizona
-    when: ""
-    laurel: true
-  - year: 2015
-    name: Rio International Sportmovies Festival (FIFE)
-    place: Rio de Janeiro, Brazil
-    when: ""
-    note: Special Jury Award
-  - year: 2016
+  screenings: 1
+- year: 2015
+  name: Portland Film Festival
+  place: Portland, Oregon
+  when: September 4
+  laurel: portland.png
+  screenings: 1
+- year: 2015
+  name: DocUtah
+  place: St. George, Utah
+  when: September 10–11
+  laurel: docutah.png
+  screenings: 2
+- year: 2015
+  name: Northeast Film Festival
+  place: ''
+  when: September 11
+  note: Winner, Best Documentary
+  laurel: northeast.png
+  screenings: 1
+- year: 2015
+  name: Berlin International Film Festival Awards (IFAB)
+  place: Berlin, Germany
+  when: September 22
+  laurel: ifab.png
+  screenings: 1
+- year: 2015
+  name: Bergen International Film Festival (BIFF)
+  place: Bergen, Norway
+  when: September 23–29
+  laurel: biff.png
+  screenings: 3
+- year: 2015
+  name: Raindance Film Festival
+  place: London, UK
+  when: September 24–25
+  laurel: raindance.png
+  screenings: 2
+- year: 2015
+  name: Balinale International Film Festival
+  place: Bali, Indonesia
+  when: September 25
+  laurel: balinale.png
+  screenings: 1
+- year: 2015
+  name: Hell's Half Mile Film & Music Festival
+  place: Bay City, Michigan
+  when: September 25–27
+  laurel: hells-half-mile.png
+  screenings: 2
+- year: 2015
+  name: Portsmouth International Film Festival
+  place: Portsmouth, UK
+  when: September 27
+  laurel_text:
+    top: Official Selection
+    name: Portsmouth Film Festival
+  screenings: 1
+- year: 2015
+  name: Marbella International Film Festival
+  place: Marbella, Spain
+  when: October 7–11
+  laurel_text:
+    top: Official Selection
+    name: Marbella Film Festival
+  screenings: 1
+- year: 2015
+  name: Tallgrass International Film Festival
+  place: Wichita, Kansas
+  when: October
+  laurel: tallgrass.png
+  screenings: 1
+- year: 2015
+  name: Flyway Film Festival
+  place: Pepin, Wisconsin
+  when: ''
+  laurel: flyway.png
+  screenings: 1
+- year: 2015
+  name: Savannah Film Festival
+  place: Savannah, Georgia
+  when: October–November
+  laurel: savannah.png
+  screenings: 1
+- year: 2015
+  name: St. Louis International Film Festival
+  place: St. Louis, Missouri
+  when: November
+  laurel: st-louis.png
+  screenings: 1
+- year: 2015
+  name: Napa Valley Film Festival
+  place: Napa Valley, California
+  when: November
+  laurel: napa.png
+  screenings: 1
+- year: 2015
+  name: DOC NYC
+  place: New York, New York
+  when: November 12–19
+  note: New York Premiere, Jock Docs section
+  laurel: doc-nyc.png
+  screenings: 1
+- year: 2015
+  name: Loft Film Fest
+  place: Tucson, Arizona
+  when: ''
+  laurel: loft.png
+  screenings: 1
+- year: 2015
+  name: Rio International Sportmovies Festival (FIFE)
+  place: Rio de Janeiro, Brazil
+  when: ''
+  note: Special Jury Award
+  laurel_text:
+    top: Special Jury Award
+    name: FIFE Rio
+  screenings: 1
+- year: 2016
+  name: Winter Film Awards
+  place: New York, New York
+  when: ''
+  note: Nominated, Best Documentary and Socially Relevant Film
+  laurel_text:
+    top: Nominee
     name: Winter Film Awards
-    place: New York, New York
-    when: ""
-    note: Nominated, Best Documentary and Socially Relevant Film
-  - year: 2016
+  screenings: 1
+- year: 2016
+  name: BCN Sports Film Festival
+  place: Barcelona, Spain
+  when: May
+  note: Winner, Best Film (Àmfora Ciutat de Barcelona)
+  laurel_text:
+    top: Winner Best Film
     name: BCN Sports Film Festival
-    place: Barcelona, Spain
-    when: May
-    note: Winner, Best Film (Àmfora Ciutat de Barcelona)
-  - year: 2016
-    name: NewFilmmakers Los Angeles
-    place: Los Angeles, California
-    when: December
-  - year: ""
+  screenings: 1
+- year: 2016
+  name: NewFilmmakers Los Angeles
+  place: Los Angeles, California
+  when: December
+  laurel_text:
+    top: Official Selection
+    name: NewFilmmakers LA
+  screenings: 1
+- year: ''
+  name: Canadian Sport Film Festival
+  place: Toronto, Canada
+  when: ''
+  laurel_text:
+    top: Official Selection
     name: Canadian Sport Film Festival
-    place: Toronto, Canada
-    when: ""
-  - year: ""
+  screenings: 1
+- year: ''
+  name: Spirit Film Festival
+  place: Tel Aviv, Israel
+  when: ''
+  laurel_text:
+    top: Official Selection
     name: Spirit Film Festival
-    place: Tel Aviv, Israel
-    when: ""
-
-# Non-festival screenings, shown under "Special screenings" in this order.
+  screenings: 1
 special:
-  - year: 2015
-    name: Kirkwall Ba' Game special screening
-    place: Kirkwall, Orkney Islands, Scotland
-    when: October 3–4
-    note: With players of the Kirkwall Ba' game. Q&A with director Jerome Thelia and writer John Fox
-  - year: 2015
-    name: Portland Museum of Art
-    place: Portland, Maine
-    when: October 9–10
-    note: Q&A with director Jerome Thelia, cinematographer David McLain and writer John Fox
-  - year: 2016
-    name: University of Notre Dame, Browning Cinema
-    place: Notre Dame, Indiana
-    when: January 31
-    note: With writer John Fox
-  - year: 2016
-    name: Bronx Documentary Center, Sports Film Series
-    place: Bronx, New York
-    when: June 8
-    note: Q&A with director Jerome Thelia
+- year: 2015
+  name: Kirkwall Ba' Game special screening
+  place: Kirkwall, Orkney Islands, Scotland
+  when: October 3–4
+  note: With players of the Kirkwall Ba' game. Q&A with director Jerome Thelia and writer John Fox
+  screenings: 2
+- year: 2015
+  name: Portland Museum of Art
+  place: Portland, Maine
+  when: October 9–10
+  note: Q&A with director Jerome Thelia, cinematographer David McLain and writer John Fox
+  screenings: 2
+- year: 2016
+  name: University of Notre Dame, Browning Cinema
+  place: Notre Dame, Indiana
+  when: January 31
+  note: With writer John Fox
+  screenings: 1
+- year: 2016
+  name: Bronx Documentary Center, Sports Film Series
+  place: Bronx, New York
+  when: June 8
+  note: Q&A with director Jerome Thelia
+  screenings: 1

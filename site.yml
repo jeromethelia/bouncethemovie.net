@@ -3,12 +3,17 @@ title: "Bounce"
 description: "BOUNCE: How the Ball Taught the World to Play — a feature documentary by Jerome Thélia."
 domain: www.bouncethemovie.net
 logo: bounce-logo-white.png          # in content/images/site/
-# Pages on the right side of the menu (the left side is the homepage sections in content/home.yml)
-pages:
-  - {path: screenings, nav: Screenings}
-  - {path: gallery-1, nav: Gallery}
-  - {path: trailers, nav: Trailers}
-  - {path: contact-horizon, nav: Contact}
+# Top menu, in order. "section" links jump to a part of the homepage (content/home.yml);
+# "page" links go to a page. nav_left = how many items sit left of the logo.
+nav:
+  - {label: Home, section: home}
+  - {label: About, section: about}
+  - {label: Festivals, page: festivals}
+  - {label: Streaming, section: streaming}
+  - {label: Gallery, page: gallery-1}
+  - {label: Trailers, page: trailers}
+  - {label: Contact, page: contact-horizon}
+nav_left: 3
 social:
   - {name: Instagram, url: "http://instagram.com/bouncethemovie"}
   - {name: Facebook, url: "https://www.facebook.com/pages/Bounce-How-the-Ball-Taught-the-World-to-Play/115495831920726?ref=hl"}
