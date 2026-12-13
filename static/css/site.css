@@ -54,7 +54,7 @@ p { margin: 0 0 1em; }
 .social svg .dot { fill: var(--link); stroke: none; }
 
 /* news */
-#news, #streaming { padding-top: 90px; }
+#streaming { padding-top: 90px; }
 .news-item { max-width: 630px; margin: 0 auto 70px; }
 .news-item img { width: 100%; }
 .news-item figcaption { font-size: 14.85px; line-height: 1.68; margin-top: 18px; }
@@ -154,4 +154,21 @@ p { margin: 0 0 1em; }
   .page-body { padding-top: 110px; }
   #home .text, #about .text { font-size: 16px; line-height: 1.5; }
   .masonry { columns: 1; }
+}
+
+/* credits (homepage, after About) */
+.credits { padding-top: 90px; }
+.credits h2 { font-size: 30px; font-weight: 400; text-transform: uppercase; margin: 0 0 40px; text-align: center; }
+.credits h3 { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--nav); text-align: center; margin: 60px 0 16px; }
+.credit-list { columns: 2; column-gap: 60px; margin: 0; }
+.credit-list div { break-inside: avoid; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 7px 0; }
+.credit-list dt { text-align: right; font: 400 11px/1.9 "Courier New", monospace; letter-spacing: 1.5px; text-transform: uppercase; color: var(--nav); }
+.credit-list dd { margin: 0; font-size: 15px; line-height: 1.5; color: #fff; }
+.name-cloud { text-align: center; font-size: 15px; line-height: 1.9; max-width: 860px; margin: 0 auto; }
+
+/* press page */
+.press h1 { text-align: center; margin-bottom: 60px; }
+.ss-title { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--nav); text-align: center; margin: 90px 0 24px; }
+@media (max-width: 900px) {
+  .credit-list { columns: 1; }
 }

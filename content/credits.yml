@@ -1,0 +1,86 @@
+# Film credits, shown on the homepage right after About. From IMDb (Dec 2026), with
+# Andrew Napier's editor credit moved to Additional Editing.
+# Each entry: role, then one name or a list of names.
+title: Credits
+credits:
+  - {role: Directed by, names: Jerome Thelia}
+  - {role: Written by, names: [John Fox, Jerome Thelia]}
+  - {role: Produced by, names: [Anne Carkeet, Andrew Napier]}
+  - {role: Producers, names: [John Fox, David McLain, Phil Mershon, Jerome Thelia, Greg Wright]}
+  - {role: Executive Producers, names: [Andrew Napier (Wrecking Crew Films), William Mershon]}
+  - {role: Associate Producers, names: [Heather Merrill, Brittany Ross]}
+  - {role: Archival Producer, names: Anne Carkeet}
+  - {role: Cinematography, names: [Daniel Katz, David McLain, Trevor Tweeten]}
+  - {role: Editor, names: Greg Wright}
+  - {role: Additional Editing, names: [Marc Masciandaro, Andrew Napier, Chris Ramey, Brittany Ross]}
+  - {role: Music, names: [Nathan Halpern, Garth Neustadter]}
+  - {role: Additional Music, names: Chris Ruggiero}
+  - {role: Assistant Editors, names: [Simone Cassas, Mira Lippold-Johnson, Brittany Ross]}
+  - {role: Digital Intermediate Editor, names: Ryan Saxe}
+  - {role: Visual Effects, names: Ryan Saxe}
+  - {role: Animation Director, names: Rodrigo de la Parra}
+  - {role: Illustrator / Storyboards, names: Victoria M. Sica}
+  - {role: Storyboards, names: Simon Ampel}
+  - {role: Graphic Designer, names: Amanda Tannen}
+  - {role: Location Sound Recordist, names: Anne Carkeet}
+  - {role: Re-recording Mixer / Supervising Sound Editor, names: Gene Park}
+  - {role: Sound Effects Editors, names: [Lawrence Herman, Danny Meltzer]}
+  - {role: Steadicam Operator, names: Trevor Tweeten}
+  - {role: First Assistant Camera, names: Adrien Bertolle}
+  - {role: Second Assistant Camera, names: Shaun Malkovich}
+  - {role: Camera Assistant, names: Shreya Sharma}
+  - {role: Digital Imaging Technician, names: Nick Constandy}
+  - {role: Gaffer, names: Andrew Hubbard}
+  - {role: Key Grip, names: Conor Stalvey}
+  - {role: Grip, names: Dylan Laziza}
+  - {role: Electricians, names: [Omar Addasi, Zach Frank]}
+  - {role: Crane Operator, names: Scott Buckler}
+  - {role: Researcher, names: Roberta Helling}
+  - {role: Transcriber, names: Marsha Talcin}
+  - {role: Assistant to Mr. Napier, names: Amanda Sonnenschein}
+featuring:
+  - Manuel Aguilar-Moreno
+  - Magnus Baillie
+  - Marc Bekoff
+  - Stuart Brown
+  - Gordon Burghardt
+  - Tom Chatfield
+  - Thorfinn Craigie
+  - Zé da Bola
+  - George Drever
+  - John Fox
+  - Emilie Genty
+  - Edgar Gibson
+  - Gary Gibson
+  - Sigurd Gibson
+  - David Goldblatt
+  - Peter Gray
+  - Hugh Hornby
+  - Marco Iacoboni
+  - Isabel Behncke Izquierdo
+  - Davie Johnston
+  - Pat Kane
+  - Melvin Konner
+  - Stan Kuczaj
+  - Lewis Lapham
+  - Paul Miller
+  - Bruce Moar
+  - Michael Moschen
+  - Jaak Panksepp
+  - Sal Paolantonio
+  - Roland Pease
+  - Anthony Pellegrini
+  - Sergio Pellis
+  - Mike Pesca
+  - Mike Roberts
+thanks:
+  - Andreas Burgess
+  - Rachel Chanoff
+  - Shawn Christensen
+  - Brenna Clarke
+  - Karen Manion
+  - J.D. Marlow
+  - Jane Napier
+  - Tim Napier
+  - Amanda Tannen
+  - Scott Tuft

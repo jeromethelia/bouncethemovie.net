@@ -6,8 +6,9 @@ Rebuilt from the original Squarespace site; its old page addresses still work (`
 
 ## Where things are
 
-- `content/home.yml` — the homepage, its sections (Home, About, News, Streaming).
+- `content/home.yml` — the homepage sections (Home, About, Streaming). `content/credits.yml` — the credits shown after About.
   Section text is Markdown. Background images are in `content/images/home/`, news images in `content/images/news/`.
+- `content/press.yml` — the Press page (news stories and the SXSW slideshow).
 - `content/festivals.yml` — the /festivals/ page: awards, festivals grouped by year (with laurels from `content/images/laurels/`), then special screenings. The tally at the top is counted from it.
 - `content/gallery.yml` — gallery images in order (files in `content/images/gallery/`).
 - `content/trailers.yml` — YouTube or Vimeo links, with an optional title.

@@ -9,11 +9,12 @@ nav:
   - {label: Home, section: home}
   - {label: About, section: about}
   - {label: Festivals, page: festivals}
+  - {label: Press, page: press}
   - {label: Streaming, section: streaming}
   - {label: Gallery, page: gallery-1}
   - {label: Trailers, page: trailers}
   - {label: Contact, page: contact-horizon}
-nav_left: 3
+nav_left: 4
 social:
   - {name: Instagram, url: "http://instagram.com/bouncethemovie"}
   - {name: Facebook, url: "https://www.facebook.com/pages/Bounce-How-the-Ball-Taught-the-World-to-Play/115495831920726?ref=hl"}

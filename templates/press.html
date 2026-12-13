@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block path %}/press/{% endblock %}
+{% block main %}
+<div class="page-body press">
+  <h1>{{ press.title }}</h1>
+  {% for it in press.stories %}
+  <figure class="news-item">
+    {% if it.link %}<a href="{{ it.link }}" target="_blank" rel="noopener">{% endif %}<img src="{{ it.img.thumb }}" width="{{ it.img.w }}" height="{{ it.img.h }}" alt="" loading="lazy">{% if it.link %}</a>{% endif %}
+    <figcaption>{{ it.text | md | safe }}</figcaption>
+  </figure>
+  {% endfor %}
+  {% if press.slides %}
+  {% if press.slideshow_caption %}<h2 class="ss-title">{{ press.slideshow_caption }}</h2>{% endif %}
+  <div class="slideshow">
+    <div class="slides">
+      {% for im in press.slides %}<img class="slide{% if loop.first %} on{% endif %}" src="{{ im.thumb }}" width="{{ im.w }}" height="{{ im.h }}" alt="{{ press.slideshow_caption or 'SXSW 2015' }}" loading="lazy">{% endfor %}
+      <button class="ss-prev" aria-label="Previous">&#8249;</button><button class="ss-next" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="thumbs">{% for im in press.slides %}<button{% if loop.first %} class="on"{% endif %} aria-label="Slide {{ loop.index }}"><img src="{{ im.thumb }}" alt="" loading="lazy"></button>{% endfor %}</div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

@@ -121,10 +121,15 @@ def main():
     for s in sections:
         s["bg"] = image("home", s.get("background"))
         s["img"] = image("home", s.get("image"))
-        for it in s.get("stories", []):
-            it["img"] = image("news", it["image"])
-        s["slides"] = [image("news", n) for n in s.get("slideshow", [])]
-    write("/", env.get_template("home.html").render(**g, active="home", title=None, sections=sections))
+    credits = load("credits.yml")
+    write("/", env.get_template("home.html").render(**g, active="home", title=None, sections=sections, credits=credits))
+
+    # ---- press ----
+    press = load("press.yml")
+    for it in press["stories"]:
+        it["img"] = image("news", it["image"])
+    press["slides"] = [image("news", n) for n in press.get("slideshow", [])]
+    write("/press/", env.get_template("press.html").render(**g, active="press", title="Press", press=press))
 
     # ---- festivals: the festival run grouped by year, special screenings, tally, awards ----
     fest = load("festivals.yml")
