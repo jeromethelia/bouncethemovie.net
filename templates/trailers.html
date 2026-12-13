@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block path %}/trailers/{% endblock %}
+{% block main %}
+<div class="page-body trailers">
+  {% for v in videos %}
+  <section class="video-section">
+    {% if v.title %}<h3>{{ v.title }}</h3>{% endif %}
+    <div class="video"><iframe src="{{ v.embed }}" title="{{ v.title or 'Bounce trailer' }}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

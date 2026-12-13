@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block bodyclass %}home{% endblock %}
+{% block main %}
+{% for s in sections %}
+<section id="{{ s.id }}" class="index-section{% if s.bg %} has-bg{% endif %}">
+  {% if s.bg %}<div class="bg" style="background-image: url('{{ s.bg.full }}')"></div>{% endif %}
+  <div class="inner">
+    {% if s.text %}<div class="text">{{ s.text | md | safe }}</div>{% endif %}
+    {% if s.bg %}{% include "_social.html" %}{% endif %}
+    {% for it in s.stories or [] %}
+    <figure class="news-item">
+      {% if it.link %}<a href="{{ it.link }}" target="_blank" rel="noopener">{% endif %}<img src="{{ it.img.thumb }}" width="{{ it.img.w }}" height="{{ it.img.h }}" alt="" loading="lazy">{% if it.link %}</a>{% endif %}
+      <figcaption>{{ it.text | md | safe }}</figcaption>
+    </figure>
+    {% endfor %}
+    {% if s.slides %}
+    <div class="slideshow">
+      <div class="slides">
+        {% for im in s.slides %}<img class="slide{% if loop.first %} on{% endif %}" src="{{ im.thumb }}" width="{{ im.w }}" height="{{ im.h }}" alt="SXSW 2015" loading="lazy">{% endfor %}
+        <button class="ss-prev" aria-label="Previous">&#8249;</button><button class="ss-next" aria-label="Next">&#8250;</button>
+      </div>
+      <div class="thumbs">{% for im in s.slides %}<button{% if loop.first %} class="on"{% endif %} aria-label="Slide {{ loop.index }}"><img src="{{ im.thumb }}" alt="" loading="lazy"></button>{% endfor %}</div>
+    </div>
+    {% endif %}
+    {% if s.img %}<a class="wide-image" href="{{ s.image_link }}" target="_blank" rel="noopener"><img src="{{ s.img.thumb }}" width="{{ s.img.w }}" height="{{ s.img.h }}" alt="Bounce — now available on iTunes, Amazon, Vimeo and Google Play" loading="lazy"></a>{% endif %}
+  </div>
+</section>
+{% endfor %}
+{% endblock %}

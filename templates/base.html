@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} — {% endif %}{{ site.title }}</title>
+<meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
+<meta property="og:title" content="{% if title %}{{ title }} — {% endif %}{{ site.title }}">
+<meta property="og:description" content="{{ site.description }}">
+{% block og %}{% endblock %}
+<link rel="canonical" href="https://{{ site.domain }}{% block path %}/{% endblock %}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ base }}/css/site.css">
+</head>
+<body class="{% block bodyclass %}{% endblock %}">
+<header class="site-header">
+  <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav nav-left">
+    {% for n in nav %}<a href="{{ n.href }}" data-section="{{ n.key }}"{% if n.key == active %} class="active"{% endif %}>{{ n.label }}</a>{% endfor %}
+  </nav>
+  <a class="logo" href="{{ base }}/"><img src="{{ logo.thumb }}" width="{{ logo.w }}" height="{{ logo.h }}" alt="{{ site.title }} — How the Ball Taught the World to Play"></a>
+  <nav class="nav nav-right">
+    {% for n in nav_right %}<a href="{{ n.href }}"{% if n.key == active %} class="active" aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}
+  </nav>
+</header>
+<main>{% block main %}{% endblock %}</main>
+<div class="lightbox" hidden>
+  <button class="lb-close" aria-label="Close">&times;</button>
+  <button class="lb-prev" aria-label="Previous">&#8249;</button>
+  <div class="lb-stage"></div>
+  <button class="lb-next" aria-label="Next">&#8250;</button>
+</div>
+<script src="{{ base }}/js/site.js" defer></script>
+</body>
+</html>

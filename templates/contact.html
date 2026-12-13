@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block path %}/contact-horizon/{% endblock %}
+{% block bodyclass %}contact{% endblock %}
+{% block main %}
+<section class="index-section has-bg">
+  {% if bg %}<div class="bg" style="background-image: url('{{ bg.full }}')"></div>{% endif %}
+  <div class="inner center">
+    <div class="text">{{ body | safe }}</div>
+    {% include "_social.html" %}
+  </div>
+</section>
+{% endblock %}

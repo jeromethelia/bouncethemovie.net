@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block path %}/gallery-1/{% endblock %}
+{% block main %}
+<div class="page-body gallery">
+  <div class="masonry lb-group">
+    {% for im in images %}<a class="tile" href="{{ im.full }}" data-full="{{ im.full }}"><img src="{{ im.thumb }}" width="{{ im.w }}" height="{{ im.h }}" alt="Bounce — still {{ loop.index }}" loading="lazy"></a>{% endfor %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,59 @@
+sections:
+- id: home
+  nav: Home
+  background: home-page-2-08-17.jpg
+  text: |-
+    “Every image is gorgeous, every story is fascinating, and it all leads to one thing –  we are a people who need to play.” - *Bears Fonte, AMFM Magazine*
+
+    “A SXSW must-see film… Far-reaching and meaningful.  This film is a whole new ballgame” - *Charles Trapunski, Scene Creek*
+
+    “This globetrotting chronicle goes beyond the expected… Amazing cinematography” - *Norm Schrager, Meet in the Lobby*
+- id: intro-horizon
+  nav: About
+  background: home-page-3-06-16-v13.jpg
+  text: |-
+    From Brazilian favelas to dusty Congolese villages, from neolithic Scottish isles to modern soccer pitches, BOUNCE explores the little­-known origins of our favorite sports. The film crosses time, languages and continents to discover how the ball has staked its claim on our lives and fueled our passion to compete. Equal parts science, history and cultural essay, BOUNCE removes us from the scandals and commercialism of today's sports world to uncover the true reasons we play ball, helping us reclaim our universal connection to the games we love.
+
+    Inspired by the book, **[The Ball: Discovering the Object of the Game](http://www.amazon.com/Ball-Discovering-Object-Game-P-S/dp/0061881791/ref=sr_1_1?s=books&ie=UTF8&qid=1330300135&sr=1-1)** by John Fox
+- id: news
+  nav: News
+  stories:
+  - image: studio-daily.jpg
+    link: http://www.studiodaily.com/2015/12/jerome-thelia-on-4k-ball-game-doc-bounce/
+    text: Interview with Jerome by Bryant Frazer of Studio Daily.
+  - image: only-a-game.jpg
+    link: http://onlyagame.wbur.org/2015/05/02/bounce-history-sports-film
+    text: May 02 - Great radio piece about Bounce on the NPR show *[Only A Game](http://onlyagame.wbur.org/2015/05/02/bounce-history-sports-film),* hosted by Bill Littlefield.
+  - image: iffboston-qa.jpg
+    link: http://www.lonelyreviewer.com/2015/04/28/iffboston-15-video-bounce-qa/
+    text: 'Apr 30 - Here’s an excerpt from the Q&A with the filmmakers behind BOUNCE: HOW THE BALL TAUGHT THE WORLD TO PLAY, Director Jerome Thelia, Writer John Fox, & Cinematographer David McLain.'
+  - image: iffboston-sold-out.jpg
+    text: Apr 28 - Fantastic sold-out screening Sunday at the Independent Film Festival of Boston. Thanks to Boston friends and supporters for turning out in droves!
+  - image: sxsw-daily-buzz.jpg
+    link: https://soundcloud.com/daily-buzz/day-04-sxsw-2015-daily-buzz
+    text: Mar 17 - Short and fun radio interview with John Fox and Jerome Thelia about the making of Bounce. Starts at 46:38, check it out!
+  - image: efilmcritic.png
+    link: http://www.efilmcritic.com/feature.php?feature=3774
+    text: Interview with director Jerome Thélia on eFilm Critic [here](http://www.efilmcritic.com/feature.php?feature=3774).
+  slideshow:
+  - sxsw-00.jpg
+  - sxsw-01.jpg
+  - sxsw-02.jpg
+  - sxsw-03.jpg
+  - sxsw-04.jpg
+  - sxsw-05.jpg
+  - sxsw-06.jpg
+  - sxsw-07.jpg
+  - sxsw-08.jpg
+- id: watch
+  nav: Watch
+  text: |-
+    **Watch BOUNCE on:**
+
+    [Apple iTunes](https://itunes.apple.com/us/movie/bounce/id1072557885), [Amazon](https://itunes.apple.com/us/movie/bounce/id1072557885), [Vimeo](https://vimeo.com/ondemand/bounce), [YouTube on demand](https://www.youtube.com/watch?v=unIprBoZHn4), [Vudu](http://www.vudu.com/movies/#!content/747088)
+
+    **Schools and universities can purchase Bounce through our educational distributor:**
+
+    [Alexander Street Press](https://www.academicvideostore.com/video/bounce-ball-taught-world-play)
+  image: now-available.png
+  image_link: https://itunes.apple.com/us/movie/bounce/id1072557885
