@@ -78,22 +78,16 @@ p { margin: 0 0 1em; }
 .page-body { max-width: var(--content); margin: 0 auto; padding: 170px var(--pad) 100px; }
 .page-body h1 { font-size: 30px; font-weight: 400; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 14px; }
 
-/* screenings */
-.event { display: grid; grid-template-columns: 210px 46px 1fr; gap: 0 18px; margin-bottom: 70px; }
-.event-thumb { aspect-ratio: 1 / 1; background: #1d1310; overflow: hidden; }
-.event-thumb img { width: 100%; height: 100%; object-fit: cover; opacity: .35; }
-.datetag { align-self: start; background: #fff; color: #111; text-align: center; font-size: 10px; line-height: 1.2; padding: 4px 2px 6px; letter-spacing: 0; text-transform: uppercase; }
-.datetag span { display: block; }
-.datetag .d { font-size: 20px; font-weight: 400; }
-.datetag .t { font-size: 8px; }
-.event-info h2, .event-page h1 { font-size: 26px; line-height: 1.2; font-weight: 400; text-transform: uppercase; margin: 0 0 12px; }
-.event-info h2 a { color: #fff; }
-.when { font: 400 11px/1.7 "Courier New", monospace; letter-spacing: 2px; text-transform: uppercase; color: var(--nav); }
-.event-text { font-size: 14px; line-height: 1.6; }
-.more { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
-.back { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
-.event-image { margin: 24px 0; max-width: 600px; width: 100%; }
-.pager { display: flex; justify-content: space-between; gap: 20px; margin-top: 60px; font-size: 13px; }
+/* screenings: festival list */
+.festivals .intro { font-size: 16px; line-height: 1.6; margin-bottom: 50px; }
+.fest-year { margin-bottom: 50px; }
+.fest-year h2 { font-size: 14px; font-weight: 600; letter-spacing: 3px; color: var(--nav); border-bottom: 1px solid rgba(255,255,255,.15); padding-bottom: 10px; margin: 0 0 6px; }
+.fest-year ul { list-style: none; margin: 0; padding: 0; }
+.fest-year li { display: grid; grid-template-columns: 1fr auto; gap: 2px 24px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.06); }
+.fest-name { font-size: 19px; font-weight: 400; text-transform: uppercase; color: #fff; }
+.fest-meta { font: 400 12px/1.9 "Courier New", monospace; letter-spacing: 2px; text-transform: uppercase; color: var(--nav); text-align: right; }
+.fest-note { grid-column: 1 / -1; font-size: 14px; color: var(--link); }
+@media (max-width: 900px) { .fest-year li { grid-template-columns: 1fr; } .fest-meta { text-align: left; } }
 
 /* gallery: two-column masonry */
 .page-body.gallery { max-width: 1400px; }
@@ -136,7 +130,5 @@ p { margin: 0 0 1em; }
   .index-section { padding: 110px var(--pad) 60px; }
   .page-body { padding-top: 110px; }
   #home .text, #intro-horizon .text { font-size: 16px; line-height: 1.5; }
-  .event { grid-template-columns: 46px 1fr; row-gap: 14px; }
-  .event-thumb { display: none; }
   .masonry { columns: 1; }
 }

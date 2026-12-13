@@ -1,19 +1,22 @@
 {% extends "base.html" %}
 {% block path %}/screenings/{% endblock %}
 {% block main %}
-<div class="page-body events">
-  {% for e in events %}
-  <article class="event">
-    <a class="event-thumb" href="{{ e.href }}">{% if e.img %}<img src="{{ e.img.thumb }}" alt="" loading="lazy">{% endif %}</a>
-    <a class="datetag" href="{{ e.href }}"><span class="m">{{ e.s.strftime('%b') }}</span><span class="d">{{ e.s.day }}</span><span class="t">{{ e.s.strftime('%I:%M %p').lstrip('0') }}</span></a>
-    <div class="event-info">
-      <h2><a href="{{ e.href }}">{{ e.title }}</a></h2>
-      <p class="when">{{ e.day }}<br>{{ e.time }}</p>
-      {% if e.location %}<p class="when">{{ e.location }}</p>{% endif %}
-      <div class="event-text">{{ e.text | md | safe }}</div>
-      <a class="more" href="{{ e.href }}">View Event &rarr;</a>
-    </div>
-  </article>
+<div class="page-body festivals">
+  <h1>Festivals</h1>
+  {% if intro %}<div class="intro">{{ intro | md | safe }}</div>{% endif %}
+  {% for y in years %}
+  <section class="fest-year">
+    <h2>{{ y.year or "Also screened at" }}</h2>
+    <ul>
+      {% for f in y.festivals %}
+      <li>
+        <span class="fest-name">{{ f.name }}</span>
+        <span class="fest-meta">{{ [f.place, f.when] | select | join(" · ") }}</span>
+        {% if f.note %}<span class="fest-note">{{ f.note }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
   {% endfor %}
 </div>
 {% endblock %}

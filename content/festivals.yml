@@ -1,0 +1,138 @@
+# Festival run of BOUNCE, shown on /screenings/ in this order (grouped by year).
+# laurel: true = one of the 18 laurels on the homepage image.
+# Fields: name, place, when, note (optional, Markdown), laurel (optional)
+intro: |-
+  BOUNCE premiered at SXSW in March 2015 and went on to screen at festivals around the world.
+festivals:
+  - year: 2015
+    name: SXSW Film Festival
+    place: Austin, Texas
+    when: March 14–21
+    note: World Premiere
+    laurel: true
+  - year: 2015
+    name: Independent Film Festival Boston
+    place: Somerville, Massachusetts
+    when: April 26
+    laurel: true
+  - year: 2015
+    name: Telluride Mountainfilm
+    place: Telluride, Colorado
+    when: May 22–24
+    laurel: true
+  - year: 2015
+    name: Destiny City Film Festival
+    place: Tacoma, Washington
+    when: August 28
+  - year: 2015
+    name: Portland Film Festival
+    place: Portland, Oregon
+    when: September 4
+    laurel: true
+  - year: 2015
+    name: DocUtah
+    place: St. George, Utah
+    when: September 10–11
+    laurel: true
+  - year: 2015
+    name: Northeast Film Festival
+    place: ""
+    when: September 11
+    note: Winner, Best Documentary
+    laurel: true
+  - year: 2015
+    name: Berlin International Film Festival Awards (IFAB)
+    place: Berlin, Germany
+    when: September 22
+    laurel: true
+  - year: 2015
+    name: Bergen International Film Festival (BIFF)
+    place: Bergen, Norway
+    when: September 23–29
+    laurel: true
+  - year: 2015
+    name: Raindance Film Festival
+    place: London, UK
+    when: September 24–25
+    laurel: true
+  - year: 2015
+    name: Balinale International Film Festival
+    place: Bali, Indonesia
+    when: September 25
+    laurel: true
+  - year: 2015
+    name: Hell's Half Mile Film & Music Festival
+    place: Bay City, Michigan
+    when: September 25–27
+    laurel: true
+  - year: 2015
+    name: Portsmouth International Film Festival
+    place: Portsmouth, UK
+    when: September 27
+  - year: 2015
+    name: Marbella International Film Festival
+    place: Marbella, Spain
+    when: October 7–11
+  - year: 2015
+    name: Tallgrass International Film Festival
+    place: Wichita, Kansas
+    when: October
+    laurel: true
+  - year: 2015
+    name: Flyway Film Festival
+    place: Pepin, Wisconsin
+    when: ""
+    laurel: true
+  - year: 2015
+    name: Savannah Film Festival
+    place: Savannah, Georgia
+    when: October–November
+    laurel: true
+  - year: 2015
+    name: St. Louis International Film Festival
+    place: St. Louis, Missouri
+    when: November
+    laurel: true
+  - year: 2015
+    name: Napa Valley Film Festival
+    place: Napa Valley, California
+    when: November
+    laurel: true
+  - year: 2015
+    name: DOC NYC
+    place: New York, New York
+    when: November 12–19
+    note: New York Premiere, Jock Docs section
+    laurel: true
+  - year: 2015
+    name: Loft Film Fest
+    place: Tucson, Arizona
+    when: ""
+    laurel: true
+  - year: 2015
+    name: Rio International Sportmovies Festival (FIFE)
+    place: Rio de Janeiro, Brazil
+    when: ""
+    note: Special Jury Award
+  - year: 2016
+    name: Winter Film Awards
+    place: New York, New York
+    when: ""
+    note: Nominated, Best Documentary and Socially Relevant Film
+  - year: 2016
+    name: BCN Sports Film Festival
+    place: Barcelona, Spain
+    when: May
+    note: Winner, Best Film (Àmfora Ciutat de Barcelona)
+  - year: 2016
+    name: NewFilmmakers Los Angeles
+    place: Los Angeles, California
+    when: December
+  - year: ""
+    name: Canadian Sport Film Festival
+    place: Toronto, Canada
+    when: ""
+  - year: ""
+    name: Spirit Film Festival
+    place: Tel Aviv, Israel
+    when: ""

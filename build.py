@@ -6,7 +6,7 @@
 
 Requires: pip install pyyaml jinja2 markdown pillow
 """
-import os, re, shutil, sys, hashlib, datetime
+import os, re, shutil, sys, hashlib
 import yaml, markdown
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from PIL import Image, ImageOps
@@ -99,16 +99,6 @@ def write(path, html):
     open(path, "w", encoding="utf-8").write(html)
 
 
-def when(start, end):
-    s = datetime.datetime.strptime(start, "%Y-%m-%d %H:%M")
-    e = datetime.datetime.strptime(end, "%Y-%m-%d %H:%M")
-    t = lambda d: d.strftime("%I:%M %p").lstrip("0")
-    day = f"{s:%A}, {s:%B} {s.day}, {s.year}"
-    if e.date() == s.date():
-        return {"day": day, "time": f"{t(s)} – {t(e)}", "s": s}
-    return {"day": day, "time": f"{t(s)} – {e:%A}, {e:%B} {e.day}, {e.year} {t(e)}", "s": s}
-
-
 def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
@@ -132,20 +122,16 @@ def main():
         s["slides"] = [image("news", n) for n in s.get("slideshow", [])]
     write("/", env.get_template("home.html").render(**g, active="home", title=None, sections=sections))
 
-    # ---- screenings: list + one page per event (same URLs as Squarespace) ----
-    events = load("screenings.yml")["events"]
-    for e in events:
-        e.update(when(e["start"], e["end"]))
-        e["img"] = image("screenings", e.get("image"))
-        e["href"] = f"{BASE}/screenings/{e['url']}/"
-    events.sort(key=lambda e: e["s"], reverse=True)
+    # ---- screenings: the festival run, grouped by year ----
+    fest = load("festivals.yml")
+    years = []
+    for f in fest["festivals"]:
+        y = str(f.get("year") or "")
+        if not years or years[-1]["year"] != y:
+            years.append({"year": y, "festivals": []})
+        years[-1]["festivals"].append(f)
     write("/screenings/", env.get_template("screenings.html").render(
-        **g, active="screenings", title="Screenings", events=events))
-    for i, e in enumerate(events):
-        newer = events[i - 1] if i > 0 else None
-        older = events[i + 1] if i + 1 < len(events) else None
-        write(f"/screenings/{e['url']}/", env.get_template("event.html").render(
-            **g, active="screenings", title=e["title"], e=e, newer=newer, older=older))
+        **g, active="screenings", title="Screenings", intro=fest.get("intro"), years=years))
 
     # ---- gallery ----
     imgs = [image("gallery", n) for n in load("gallery.yml")["images"]]
@@ -170,7 +156,7 @@ def main():
     if SITE.get("domain") and not BASE:
         open(os.path.join(OUT, "CNAME"), "w").write(SITE["domain"] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
-    print(f"Built home ({len(sections)} sections), {len(events)} screenings, {len(imgs)} gallery images -> _site/")
+    print(f"Built home ({len(sections)} sections), {len(fest['festivals'])} festivals, {len(imgs)} gallery images -> _site/")
 
 
 if __name__ == "__main__":

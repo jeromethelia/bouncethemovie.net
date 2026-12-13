@@ -8,8 +8,7 @@ Rebuilt from the original Squarespace site, keeping its page addresses (`/screen
 
 - `content/home.yml` — the homepage, one section per menu item on the left (Home, About, News, Watch).
   Section text is Markdown. Background images are in `content/images/home/`, news images in `content/images/news/`.
-- `content/screenings.yml` — screenings, newest first on the site whatever order they're in here.
-  Each one also gets its own page at `/screenings/<url>/`. Images in `content/images/screenings/`.
+- `content/festivals.yml` — the festival list shown on /screenings/, grouped by year in the order listed.
 - `content/gallery.yml` — gallery images in order (files in `content/images/gallery/`).
 - `content/trailers.yml` — YouTube or Vimeo links, with an optional title.
 - `content/pages/contact.md` — contact text and background image.
@@ -19,17 +18,16 @@ Rebuilt from the original Squarespace site, keeping its page addresses (`/screen
 
 Images can be any size; they're resized at build.
 
-## Add a screening
+## Add a festival
+
+Add an entry to `content/festivals.yml` in the right place:
 
 ```yaml
-- title: "Some Film Festival"
-  url: 2027/4/12/some-film-festival     # page address under /screenings/
-  start: 2027-04-12 19:30               # local time
-  end: 2027-04-12 21:00
-  image: some-film-festival.jpg         # optional, in content/images/screenings/
-  location: "Theater name, City"        # optional
-  text: |-
-    Q&A with director Jerome Thelia. Tickets [here](https://example.com).
+  - year: 2027
+    name: Some Film Festival
+    place: City, Country
+    when: April 12          # optional
+    note: Winner, Best Documentary   # optional
 ```
 
 ## Preview locally
