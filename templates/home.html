@@ -14,13 +14,12 @@
 <section id="credits" class="index-section credits">
   <div class="inner">
     <h2>{{ credits.title }}</h2>
+    {% if credits.featuring %}<h3 class="first">Featuring</h3><p class="name-cloud">{{ credits.featuring | join(" · ") }}</p>{% endif %}
     <dl class="credit-list">
       {% for c in credits.credits %}
       <div><dt>{{ c.role }}</dt><dd>{% if c.names is string %}{{ c.names }}{% else %}{{ c.names | join("<br>" | safe) }}{% endif %}</dd></div>
       {% endfor %}
     </dl>
-    {% if credits.featuring %}<h3>Featuring</h3><p class="name-cloud">{{ credits.featuring | join(" · ") }}</p>{% endif %}
-    {% if credits.thanks %}<h3>Special Thanks</h3><p class="name-cloud">{{ credits.thanks | join(" · ") }}</p>{% endif %}
   </div>
 </section>
 {% endif %}

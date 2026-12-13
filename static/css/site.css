@@ -177,3 +177,4 @@ p { margin: 0 0 1em; }
   .nav { gap: 6px 16px; }
   .nav a { letter-spacing: 1.5px; }
 }
+.credits h3.first { margin-top: 0; } .credits .name-cloud + .credit-list { margin-top: 60px; }
