@@ -103,7 +103,7 @@ p { margin: 0 0 1em; }
 .fest-name { font-size: 19px; font-weight: 400; text-transform: uppercase; color: #fff; }
 .fest-meta { font: 400 12px/1.9 "Courier New", monospace; letter-spacing: 2px; text-transform: uppercase; color: var(--nav); text-align: right; }
 .fest-note { font-size: 14px; color: var(--link); }
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .tally { gap: 30px; } .tally b { font-size: 38px; }
   .fest-year li, .fest-year li.with-laurel { grid-template-columns: 1fr; }
   .fest-year li.with-laurel { grid-template-columns: 84px 1fr; }
@@ -137,7 +137,7 @@ p { margin: 0 0 1em; }
 .lb-next { right: 6px; top: 50%; transform: translateY(-50%); }
 
 /* ---------- small screens ---------- */
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .site-header, .site-header.scrolled { grid-template-columns: auto 1fr; padding: 14px var(--pad); background: rgba(16,8,6,.96); }
   .logo { grid-column: 1; grid-row: 1; }
   .logo img, .scrolled .logo img { width: 120px; }
@@ -169,6 +169,11 @@ p { margin: 0 0 1em; }
 /* press page */
 .press h1 { text-align: center; margin-bottom: 60px; }
 .ss-title { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--nav); text-align: center; margin: 90px 0 24px; }
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .credit-list { columns: 1; }
+}
+@media (min-width: 1001px) and (max-width: 1260px) {
+  .site-header { column-gap: 22px; }
+  .nav { gap: 6px 16px; }
+  .nav a { letter-spacing: 1.5px; }
 }
