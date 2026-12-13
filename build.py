@@ -131,7 +131,8 @@ def main():
             years.append({"year": y, "festivals": []})
         years[-1]["festivals"].append(f)
     write("/screenings/", env.get_template("screenings.html").render(
-        **g, active="screenings", title="Screenings", intro=fest.get("intro"), years=years))
+        **g, active="screenings", title="Screenings", intro=fest.get("intro"), years=years,
+        special=fest.get("special") or []))
 
     # ---- gallery ----
     imgs = [image("gallery", n) for n in load("gallery.yml")["images"]]

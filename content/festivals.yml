@@ -136,3 +136,26 @@ festivals:
     name: Spirit Film Festival
     place: Tel Aviv, Israel
     when: ""
+
+# Non-festival screenings, shown under "Special screenings" in this order.
+special:
+  - year: 2015
+    name: Kirkwall Ba' Game special screening
+    place: Kirkwall, Orkney Islands, Scotland
+    when: October 3–4
+    note: With players of the Kirkwall Ba' game. Q&A with director Jerome Thelia and writer John Fox
+  - year: 2015
+    name: Portland Museum of Art
+    place: Portland, Maine
+    when: October 9–10
+    note: Q&A with director Jerome Thelia, cinematographer David McLain and writer John Fox
+  - year: 2016
+    name: University of Notre Dame, Browning Cinema
+    place: Notre Dame, Indiana
+    when: January 31
+    note: With writer John Fox
+  - year: 2016
+    name: Bronx Documentary Center, Sports Film Series
+    place: Bronx, New York
+    when: June 8
+    note: Q&A with director Jerome Thelia

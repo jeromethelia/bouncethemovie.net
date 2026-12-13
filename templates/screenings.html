@@ -18,5 +18,19 @@
     </ul>
   </section>
   {% endfor %}
+  {% if special %}
+  <h1 class="special-title">Special screenings</h1>
+  <section class="fest-year">
+    <ul>
+      {% for f in special %}
+      <li>
+        <span class="fest-name">{{ f.name }}</span>
+        <span class="fest-meta">{{ [f.place, (f.when ~ ", " ~ f.year) if f.when else f.year] | select | join(" · ") }}</span>
+        {% if f.note %}<span class="fest-note">{{ f.note }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 </div>
 {% endblock %}

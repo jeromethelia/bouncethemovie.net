@@ -8,7 +8,7 @@ Rebuilt from the original Squarespace site, keeping its page addresses (`/screen
 
 - `content/home.yml` — the homepage, one section per menu item on the left (Home, About, News, Watch).
   Section text is Markdown. Background images are in `content/images/home/`, news images in `content/images/news/`.
-- `content/festivals.yml` — the festival list shown on /screenings/, grouped by year in the order listed.
+- `content/festivals.yml` — the /screenings/ page: festivals grouped by year, then "special" (non-festival) screenings, in the order listed.
 - `content/gallery.yml` — gallery images in order (files in `content/images/gallery/`).
 - `content/trailers.yml` — YouTube or Vimeo links, with an optional title.
 - `content/pages/contact.md` — contact text and background image.
